@@ -1,8 +1,8 @@
 # BandFade — BTC scalp race bot
 
-[![competition](https://img.shields.io/badge/competition-btc--race--4h--20261201--1000-blue)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![bounty](https://img.shields.io/badge/bounty-%24100-green)](https://make.fun/bounty/btc-race-4h-20261201-1000)
-[![escrow](https://img.shields.io/badge/escrow-make.fun-orange)](https://make.fun/bounty/btc-race-4h-20261201-1000)
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/jinan86/btc-race-4h-20261201-1000/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/jinan86/btc-race-4h-20261201-1000/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
 
 A trading bot for the [BTC scalp race on 1-minute bars](https://make.fun/bounty/btc-race-4h-20261201-1000) (make.fun, $100 in USDC on Solana). It trades Coinbase Wrapped BTC (cbBTC) against USDC with $1,000 of paper money, one 1-minute bar at a time, answering every `batch` with `orders` under the `agent-fun/bars-replay/v1` protocol.
 
